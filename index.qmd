@@ -14,11 +14,11 @@ about:
       href: mailto:lauraz17@g.ucla.edu
     - icon: file-earmark-person
       text: Resume (PDF)
-      href: files/Laura_Zhou_Resume.pdf
+      href: https://laurayz17.github.io/my140xp/files/Laura_Zhou_Resume.pdf
       target: _blank
     - icon: person-lines-fill
       text: About Me
-      href: about.qmd
+      href: https://laurayz17.github.io/my140xp/about.html
 ---
 
 [Statistics & Data Science · UCLA]{.tagline}
