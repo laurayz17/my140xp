@@ -2,7 +2,7 @@
 
 Source code for my personal website, built with [Quarto](https://quarto.org) and hosted on GitHub Pages.
 
-**Live site:** https://USERNAME.github.io/my140xp/
+**Live site:** https://laurayz17.github.io/my140xp/
 
 ## Structure
 
