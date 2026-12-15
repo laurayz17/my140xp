@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Laura Zhou",
+    "section": "",
+    "text": "Statistics & Data Science · UCLA\nHi, I’m Laura! I’m a Statistics and Data Science student at the University of California, Los Angeles, interested in using data to investigate and better understand the world around us. I enjoy exploring new ideas, working through interesting problems, and finding connections across different fields.\nlauraz17@g.ucla.edu"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "I’m a Statistics and Data Science student at UCLA with research and internship experience in clinical modeling, sports analytics, and data visualization. You can reach me at lauraz17@g.ucla.edu or download my resume."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\n\nUniversity of California, Los Angeles\n\nDepartment of Statistics and Data Science 2023 – Present\n\nSelected coursework: Intro to Statistical Reasoning, Intro to Probability, Intro to Data Analysis and Regression, Calculus of Several Variables, Linear Algebra and Applications, Intro to Programming, Intermediate Programming."
+  },
+  {
+    "objectID": "about.html#research-work-experience",
+    "href": "about.html#research-work-experience",
+    "title": "About Me",
+    "section": "Research & Work Experience",
+    "text": "Research & Work Experience\n\nHeart-Failure Patient Trajectory Modeling\n\nUniversity of Florida Summer 2026 – Present\n\nBuilt an interpretable model of heart-failure patient trajectories that identifies 7 clinical states and improves mortality discrimination over age and sex, with an evaluation designed to remove biases that inflate reported accuracy in clinical prediction research. Manuscript in preparation for publication.\n\n\nSoccer Analytics Intern\n\nUniversity of Michigan, Ann Arbor Summer 2025\n\nAnalyzed match and training data from the men’s and women’s soccer teams and built heatmaps, passing networks, and a workload dashboard that coaches used to evaluate opponents and player performance. Translated findings into recommendations on formations, pressing and set-piece strategy, and training load.\n\n\nNBA Game Analytics Project\n\nUniversity of California, Los Angeles Spring 2025\n\nBuilt a multiple linear regression model to predict team performance from game statistics, including visualization, variable selection, and model diagnostics, and wrote a technical report of the findings.\n\n\nData Analyst Intern\n\nUniversity of Wisconsin – Madison Summer 2024\n\nUsed Tableau and Tableau Prep to analyze Los Angeles crime statistics, investigating the nature and demographics of crimes across districts and presenting the findings through data visualizations.\n\n\nBiological Anthropology Data Collection & Inquiry Project\n\nUniversity of Wisconsin – Madison Summer 2022\n\nExamined skeletons from archaeological sites, recorded observations, processed and inspected the data, and wrote reports on the insights.\n\n\nImmigration and Public Policy Project\n\nUniversity of Wisconsin – Madison Summer 2021\n\nInterviewed immigrants about their experiences, analyzed the data, and reported findings on the current state of immigration policy."
+  },
+  {
+    "objectID": "about.html#leadership",
+    "href": "about.html#leadership",
+    "title": "About Me",
+    "section": "Leadership",
+    "text": "Leadership\n\nFounder, AnthroShine\n\nMadison, Wisconsin 2021 – Present\n\nFounded a non-profit that supports culture- and diversity-related education for young children and raises awareness of social inequality."
+  },
+  {
+    "objectID": "about.html#skills",
+    "href": "about.html#skills",
+    "title": "About Me",
+    "section": "Skills",
+    "text": "Skills\n\nR Python C++ SQL Tableau Excel LaTeX"
+  }
+]

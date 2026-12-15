@@ -1,0 +1,84 @@
+---
+title: "About Me"
+toc: true
+toc-title: "On this page"
+toc-depth: 2
+---
+
+I'm a Statistics and Data Science student at UCLA with research and internship experience in clinical modeling, sports analytics, and data visualization. You can reach me at [lauraz17@g.ucla.edu](mailto:lauraz17@g.ucla.edu) or [download my resume](files/Laura_Zhou_Resume.pdf){target="_blank"}.
+
+## Education
+
+::: entry
+### University of California, Los Angeles
+::: entry-meta
+[Department of Statistics and Data Science]{} [2023 – Present]{}
+:::
+**Selected coursework:** Intro to Statistical Reasoning, Intro to Probability, Intro to Data Analysis and Regression, Calculus of Several Variables, Linear Algebra and Applications, Intro to Programming, Intermediate Programming.
+:::
+
+## Research & Work Experience
+
+::: entry
+### Heart-Failure Patient Trajectory Modeling
+::: entry-meta
+[University of Florida]{} [Summer 2026 – Present]{}
+:::
+Built an interpretable model of heart-failure patient trajectories that identifies 7 clinical states and improves mortality discrimination over age and sex, with an evaluation designed to remove biases that inflate reported accuracy in clinical prediction research. Manuscript in preparation for publication.
+:::
+
+::: entry
+### Soccer Analytics Intern
+::: entry-meta
+[University of Michigan, Ann Arbor]{} [Summer 2025]{}
+:::
+Analyzed match and training data from the men's and women's soccer teams and built heatmaps, passing networks, and a workload dashboard that coaches used to evaluate opponents and player performance. Translated findings into recommendations on formations, pressing and set-piece strategy, and training load.
+:::
+
+::: entry
+### NBA Game Analytics Project
+::: entry-meta
+[University of California, Los Angeles]{} [Spring 2025]{}
+:::
+Built a multiple linear regression model to predict team performance from game statistics, including visualization, variable selection, and model diagnostics, and wrote a technical report of the findings.
+:::
+
+::: entry
+### Data Analyst Intern
+::: entry-meta
+[University of Wisconsin – Madison]{} [Summer 2024]{}
+:::
+Used Tableau and Tableau Prep to analyze Los Angeles crime statistics, investigating the nature and demographics of crimes across districts and presenting the findings through data visualizations.
+:::
+
+::: entry
+### Biological Anthropology Data Collection & Inquiry Project
+::: entry-meta
+[University of Wisconsin – Madison]{} [Summer 2022]{}
+:::
+Examined skeletons from archaeological sites, recorded observations, processed and inspected the data, and wrote reports on the insights.
+:::
+
+::: entry
+### Immigration and Public Policy Project
+::: entry-meta
+[University of Wisconsin – Madison]{} [Summer 2021]{}
+:::
+Interviewed immigrants about their experiences, analyzed the data, and reported findings on the current state of immigration policy.
+:::
+
+## Leadership
+
+::: entry
+### Founder, AnthroShine
+::: entry-meta
+[Madison, Wisconsin]{} [2021 – Present]{}
+:::
+Founded a non-profit that supports culture- and diversity-related education for young children and raises awareness of social inequality.
+:::
+
+## Skills
+
+::: skills
+[R]{} [Python]{} [C++]{} [SQL]{} [Tableau]{} [Excel]{} [LaTeX]{}
+:::

@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - files/
+
+website:
+  title: "Laura Zhou"
+  description: "Statistics and Data Science student at UCLA"
+  page-navigation: false
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: files/Laura_Zhou_Resume.pdf
+        text: Resume (PDF)
+        target: _blank
+    right:
+      - icon: envelope-fill
+        href: mailto:lauraz17@g.ucla.edu
+        aria-label: Email Laura
+  page-footer:
+    left: "© 2026 Laura Zhou"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      - flatly
+      - custom.scss
+    toc: false
+    smooth-scroll: true

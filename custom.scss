@@ -1,0 +1,90 @@
+/*-- scss:defaults --*/
+// UCLA-inspired palette on top of the Flatly Bootswatch theme
+$primary:   #2774AE;   // UCLA blue
+$secondary: #003B5C;   // darker blue
+$link-color: #2774AE;
+$font-family-sans-serif: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+$headings-font-weight: 600;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap');
+
+// Home page (jolla about template)
+.quarto-about-jolla img.about-image {
+  border: 4px solid #FFD100;   // UCLA gold ring
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+.quarto-about-jolla .about-links .about-link {
+  border: 2px solid $primary;
+  border-radius: 999px;
+  padding: 0.45rem 1.1rem;
+  color: $primary;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.quarto-about-jolla .about-links .about-link:hover,
+.quarto-about-jolla .about-links .about-link:focus-visible {
+  background-color: $primary;
+  color: #fff;
+}
+.quarto-about-jolla .about-contents {
+  max-width: 40rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+.quarto-about-jolla p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+.contact-email {
+  font-weight: 600;
+}
+
+// Clear keyboard focus everywhere
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #FFD100;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+.tagline {
+  font-size: 1.2rem;
+  color: $secondary;
+  font-weight: 600;
+}
+
+// About page: education / experience entries
+.entry {
+  border-left: 3px solid $primary;
+  padding: 0.25rem 0 0.25rem 1rem;
+  margin: 0 0 1.5rem 0;
+}
+.entry h3 {
+  margin: 0 0 0.15rem 0;
+  font-size: 1.15rem;
+}
+.entry-meta p {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  color: #595f66;   // 6.4:1 contrast on white
+  font-style: italic;
+  margin-bottom: 0.4rem;
+  gap: 0.5rem;
+}
+.entry > p:last-child { margin-bottom: 0; }
+
+.skills span {
+  display: inline-block;
+  background: rgba(39, 116, 174, 0.1);
+  color: $secondary;
+  border-radius: 999px;
+  padding: 0.2rem 0.8rem;
+  margin: 0 0.35rem 0.5rem 0;
+  font-weight: 600;
+}

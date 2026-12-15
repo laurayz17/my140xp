@@ -1,0 +1,28 @@
+---
+title: "Laura Zhou"
+pagetitle: "Laura Zhou"
+image: images/profile.jpg
+image-alt: "Portrait of Laura Zhou"
+about:
+  template: jolla
+  image-shape: round
+  image-width: 15em
+  image-alt: "Portrait of Laura Zhou"
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:lauraz17@g.ucla.edu
+    - icon: file-earmark-person
+      text: Resume (PDF)
+      href: files/Laura_Zhou_Resume.pdf
+      target: _blank
+    - icon: person-lines-fill
+      text: About Me
+      href: about.qmd
+---
+
+[Statistics & Data Science · UCLA]{.tagline}
+
+Hi, I’m Laura! I’m a Statistics and Data Science student at the University of California, Los Angeles, interested in using data to investigate and better understand the world around us. I enjoy exploring new ideas, working through interesting problems, and finding connections across different fields.
+
+[lauraz17@g.ucla.edu](mailto:lauraz17@g.ucla.edu){.contact-email}
